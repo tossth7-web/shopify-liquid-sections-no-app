@@ -47,6 +47,7 @@ Full step-by-step instructions are in [`INSTALL-GUIDE.md`](INSTALL-GUIDE.md).
 
 1. [How I Replaced a $15/mo Shopify Countdown Bar App with 194 Lines of Pure Liquid](https://dev.to/alice_43/how-i-replaced-a-15mo-shopify-countdown-bar-app-with-194-lines-of-pure-liquid-zero-external-4p6k)
 2. [How to Build a Zero-JS Shopify FAQ Accordion + Automatic FAQPage SEO Schema in Pure Liquid](https://dev.to/alice_43/how-to-build-a-zero-js-shopify-faq-accordion-automatic-faqpage-seo-schema-in-pure-liquid-4h3f)
+3. [How to Build a Shopify Sticky Add-to-Cart Bar in Pure Liquid (Zero Apps, Mobile-Ready)](https://dev.to/alice_43/how-to-build-a-shopify-sticky-add-to-cart-bar-in-pure-liquid-zero-apps-mobile-ready-2ob7)
 
 ---
 
